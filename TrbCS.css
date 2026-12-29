@@ -10,6 +10,54 @@ body {
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
 }
 
+.title1 {
+    color: #ffffff;
+}
+
+.title2 {
+    color: #000000;
+}
+
+.title3 {
+    color: #8493af;
+}
+
+.btn1 {
+    display: inline-block;
+    background-color: #bd0068;
+    color: #ffffff;
+    padding: 10px 36px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.btn1:hover {
+    background-color: #bd0068ce;
+}
+
+.btn2 {
+    display: inline-block;
+    background-color: #0370b6;
+    color: #ffffff;
+    padding: 10px 36px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.btn2:hover {
+    background-color: #025d99;
+}
+
 /*------------------------------------------------------------- */
 
 /* Reset base para a secção */
@@ -183,7 +231,6 @@ body {
 
 /*------------------------------------------------------------- */
 
-
 .MWC27 {
     background-color: #ffffff ;
 }
@@ -213,7 +260,6 @@ body {
     object-fit: cover;
 }
 
-
 .secMCW27 {
     max-width: 1200px;
     margin: 0 auto;
@@ -228,7 +274,12 @@ body {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 18px;
+    gap: 5px;
+}
+
+.secMWC27text span {
+    font-size: 20px;
+    color: #8f939a;
 }
 
 .MWC27ImgLeft {
@@ -238,57 +289,6 @@ body {
     display: block;
     object-fit: cover;
     order: -1;
-}
-
-
-.title1 {
-    color: #ffffff;
-}
-
-.title2 {
-    color: #000000;
-}
-
-.title3 {
-    color: #8493af;
-}
-
-
-
-.btn1 {
-    display: inline-block;
-    background-color: #bd0068;
-    color: #ffffff;
-    padding: 10px 36px;
-    border: none;
-    border-radius: 5px;
-    font-size: 16px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    cursor: pointer;
-}
-
-.btn1:hover {
-    background-color: #bd0068ce;
-}
-
-.btn2 {
-    display: inline-block;
-    background-color: #0370b6;
-    color: #ffffff;
-    padding: 10px 36px;
-    border: none;
-    border-radius: 5px;
-    font-size: 16px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    cursor: pointer;
-}
-
-.btn2:hover {
-    background-color: #025d99;
 }
 
 /* Keynote Speakers Section*/
@@ -445,7 +445,6 @@ body {
 }
 
 /* Our Themes: Your Agenda Section*/
-
 .themesAgenda {
     background-image: url("img/gradiantbackground2.jpg");
     background-size: cover;
@@ -478,15 +477,15 @@ body {
     max-width: 205px;
     border: 1px solid #8493af;
     border-radius: 6px;
-    padding: 20px 14px 16px;
+    padding: 20px 36px 16px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    background-color: transparent;
 }
 
 .theme-card:hover {
-    color: #ffffff;
-    opacity: 75%;
+    background-color: rgba(255, 255, 255, 0.12);
 }
 
 .theme-logo {
@@ -505,25 +504,27 @@ body {
 
 .theme-sponsor-box {
     width: 100%;
+    height: 110px;
     margin-top: auto;
-    padding-top: 14px;
+    padding-top: 10px;
+    padding-bottom: 10px;
     border-top: 1px solid #8493af;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
 }
 
 .theme-sponsor {
-    margin: 0;
-    font-size: 10px;
-    letter-spacing: 0.08em;
+    margin: 0px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
     text-transform: uppercase;
-    opacity: 0.85;
+    color: #ffffff;
 }
 
 .theme-Sponlogo {
-    max-height: 150px;
+    max-height: 45px;
     max-width: 120px;
     object-fit: contain;
     display: block;
@@ -564,13 +565,16 @@ body {
     flex: 1 1 220px;
     display: flex;
     flex-direction: column;
-    justify-content: flex;
+    justify-content: flex-start;
     gap: 16px;
+    /*para o efeito d   o :hover*/
+    padding: 20px;
+    border-radius: 16px;
 }
 
 .Exp-card:hover {
-    color: #8493af;
-    opacity: 75%;
+    background-color: #cdcdd8;
+    cursor: pointer;
 }
 
 .Exp-card-img {
@@ -687,10 +691,9 @@ body {
     background-color: #ec1583;
     color: #ffffff;
     border: none;
-    border-radius: 999px;
-    padding: 6px 14px;
-    font-size: 11px;
-    font-weight: 600;
+    border-radius: 900px;
+    padding: 6px 17px;
+    font-size: 14px;
     cursor: pointer;
 }
 
@@ -709,8 +712,7 @@ body {
 }
 
 .keyHeadlMWCRight img {
-    width: 185px;
-    aspect-ratio: 16 / 10;
+    width: 260px;
     object-fit: cover;
     border-radius: 10px;
     flex-shrink: 0;
@@ -724,7 +726,7 @@ body {
 }
 
 .keyHeadlMWCRight h3 {
-    font-size: 16px;
+    font-size: 19px;
     font-weight: 700;
     line-height: 1.35;
     margin: 0;
@@ -735,7 +737,7 @@ body {
     align-items: center;
     flex-wrap: wrap;
     gap: 10px;
-    font-size: 13px;
+    font-size: 16px;
     color: #4b5563;
     margin: 0;
 }
@@ -743,12 +745,18 @@ body {
 .keyHeadlMWCRight p span {
     background-color: #ec1583;
     color: #ffffff;
-    border-radius: 999px;
-    padding: 5px 12px;
-    font-size: 11px;
+    border-radius: 900px;
+    padding: 6px 17px;
+    font-size: 14px;
     font-weight: 600;
-    white-space: nowrap;
 }
+
+.keyHeadlMWCLeft:hover, .keyHeadl-card:hover {
+    .keyHeadl-card-text {
+        text-decoration: underline;
+    }
+}
+
 
 /* Stay up to date on the latest #MWC27 news Section */
 .MWC27news {
@@ -758,14 +766,13 @@ body {
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    gap: 48px;
-    padding: 24px;
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    gap: 200px;
+    padding: 30px 0px;
 }
 
 .MWC27news p {
     margin: 0;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 400;
     white-space: nowrap;
 }
@@ -781,7 +788,7 @@ body {
     border-radius: 6px;
     padding: 5px;
     width: 100%;
-    max-width: 560px;
+    max-width: 780px;
     box-sizing: border-box;
 }
 
@@ -791,7 +798,7 @@ body {
     border: none;
     outline: none;
     background: transparent;
-    padding: 10px 14px;
+    padding: 14px 10px;
     font-size: 15px;
     color: #111827;
 }
@@ -805,14 +812,17 @@ body {
     color: #ffffff;
     border: none;
     border-radius: 4px;
-    padding: 13px 14px;
+    padding: 16px 24px;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     cursor: pointer;
     flex-shrink: 0;
-    transition: background-color 0.2s ease;
+}
+
+.subscribe:hover{
+    background-color: #025d99
 }
 
 /*Partners and Sponsors Section */
@@ -842,6 +852,10 @@ body {
   max-width: 100%;
   max-height: 100%;
   /* object-fit: contain;*/
+}
+
+.partner-logo-box:hover {
+    opacity: 50%;
 }
 
 .partner-text {
@@ -874,7 +888,7 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    padding: 40px 60px 30px;
+    padding: 40px 60px 50px;
 }
 
 .endOfPage {
@@ -958,5 +972,70 @@ body {
 
 .footer-list a:hover {
     text-decoration: underline;
+}
+
+/* Ultima Ultima Section*/
+.footer-bottom {
+    grid-column: 1 / -1;        /* essencial se estiver dentro de um Grid */
+    align-self: stretch;
+    width: 100%;
+    max-width: 1240px;
+    margin: 48px auto 0;
+    padding-top: 0px;
+    padding-bottom: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 48px;
+    box-sizing: border-box;
+}
+
+
+.app-title {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.app-download {
+    flex: 0 0 auto; /* não encolhe nem força quebra */
+}
+
+.store-badges {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.store-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 46px;
+}
+
+.store-btn img {
+  height: 100%;
+  width: auto;
+  display: block;
+  border-radius: 5px;
+}
+
+.store-btn:hover {
+    opacity: 85%;
+}
+
+.footer-legal {
+    max-width: 740px;
+    margin: auto;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #ffffff;
+}
+
+.footer-legal p {
+    margin: 0;
 }
 
